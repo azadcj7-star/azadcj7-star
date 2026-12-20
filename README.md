@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi there, I'm Azad Chauhan 👋
 
-<!--
-**azadcj7-star/azadcj7-star** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a **Bachelor of Computer Applications (BCA)** student passionate about programming, problem-solving, and software development.
 
-Here are some ideas to get you started:
+### 💻 What I'm Currently Learning
+- **C Programming:** Building strong fundamentals in logic, arrays, pointers, and memory management.
+- **Python:** Exploring clean code, functions, data structures, and scripting.
+- **Linux & Git:** Managing projects efficiently using the command line, SSH, and version control.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📂 My Repositories
+- 🔹 [C-programs](https://github.com) — Practice programs and lab exercises in C.
+- 🔹 [Python-programs](https://github.com) — Python scripts and coursework solutions.
+
+### 🛠️ Tools I Use
+`C` • `Python` • `Linux` • `Git & GitHub` • `Geany`
